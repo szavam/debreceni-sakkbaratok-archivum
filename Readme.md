@@ -76,3 +76,13 @@ kezdődik.
 
 EOF
 
+
+## Technológia
+
+A projekt adatbázis-kezelője SQLite.
+
+Az adatbázis szerkezeti leírása:
+- `database/schema/schema.sql`
+
+A tényleges SQLite-adatbázisfájl helyben, a `data/` könyvtárban található.
+Az adatbázisfájlokat a Git nem követi, azok nem kerülnek fel a GitHubra.

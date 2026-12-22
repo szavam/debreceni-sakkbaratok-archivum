@@ -470,3 +470,16 @@ a technológiai döntések már megszülettek.
 
 EOF
 
+
+## 7. Adatbázis-technológia
+
+A projekt adatbázis-kezelője SQLite.
+
+Az SQL-séma helye:
+- `database/schema/schema.sql`
+
+A létrehozott adatbázisfájl helye:
+- `data/debreceni_sakkbaratok.db`
+
+Az adatbázisfájl nem kerül verziókövetésbe, csak az SQL-séma.
+Az adatbázis a sémafájl alapján bármikor újra létrehozható.

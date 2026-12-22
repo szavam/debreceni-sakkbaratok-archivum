@@ -1,0 +1,4 @@
+# SQLite adatbázisfájlok
+data/*.db
+data/*.sqlite
+data/*.sqlite3
