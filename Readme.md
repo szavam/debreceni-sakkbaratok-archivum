@@ -1,88 +1,46 @@
-cat > README.md <<'EOF'
+# Debreceni Sakkbarátok Archívum
 
-\# Debreceni Sakkbarátok Archívum
+A Debreceni Sakkbarátok Klubja csapatbajnoki eredményeinek és egyéni teljesítményeinek digitális archívuma.
 
+## A projekt célja
 
+A projekt célja a klub 2008-as alapításától kezdődő csapatbajnoki szereplések, mérkőzések, tabellák és egyéni eredmények összegyűjtése, egységes adatbázisba rendezése és feldolgozása.
 
-A Debreceni Sakkbarátok Klubja csapatbajnoki eredményeinek és egyéni
+Az adatállományból később táblázatos kimutatások és internetkapcsolat nélkül is használható weboldal készülhet.
 
-teljesítményeinek digitális archívuma.
+## Tervezett adatforrások
 
+- chess.hu – csapatbajnoki eredmények
+- Egyéb, a megyei bajnokságokhoz kapcsolódó források
+- A klub saját történeti dokumentumai és adatai
+- Magyar Sakkszövetség (MSSZ) – egyesületi és játékos-nyilvántartás
 
+## Tervezett feldolgozási kör
 
-\## A projekt célja
-
-
-
-A projekt célja a klub 2008-as alapításától kezdődő csapatbajnoki
-
-szereplések, mérkőzések, tabellák és egyéni eredmények összegyűjtése,
-
-egységes adatbázisba rendezése és feldolgozása.
-
-
-
-Az adatállományból később táblázatos kimutatások és internetkapcsolat
-
-nélkül is használható weboldal készülhet.
-
-
-
-\## Tervezett adatforrások
-
-
-
-\- chess.hu – csapatbajnoki eredmények
-
-\- Egyéb, a megyei bajnokságokhoz kapcsolódó források
-
-\- A klub saját történeti dokumentumai és adatai
-
-
-
-\## Tervezett feldolgozási kör
-
-
-
-1\. NB-s csapatbajnokságok
-
-2\. Hajdú-Bihar megyei bajnokságok
-
-3\. Egyéni teljesítmények és statisztikák
-
-
+1. NB-s csapatbajnokságok
+2. Hajdú-Bihar megyei bajnokságok
+3. Egyéni teljesítmények és statisztikák
 
 A feldolgozás a 2008/2009-es idénytől indul.
 
+## A projekt állapota
 
+- Az adatbázis szerkezete elkészült.
+- Az SQLite-adatbázis létrejött.
+- Az MSSZ 222 egyesülete bekerült az adatbázisba.
+- Az MSSZ 5470 játékosa bekerült a játékosadatbázisba.
+- A 2025/2026-os NB2 Barcza csoport kilenc csapatának adatai rögzítésre kerültek.
+- A mérkőzések és az egyéni eredmények történeti feldolgozása folyamatban van.
 
-\## A projekt állapota
+## Dokumentáció
 
-
-
-Jelenleg az adatmodell tervezése és dokumentálása zajlik.
-
-Az adatgyűjtés és a programozás csak az adatmodell véglegesítése után
-
-kezdődik.
-
-
-
-\## Dokumentáció
-
-
-
-\- \[Adatmodell](documentation/data-model.md)
-
-EOF
-
+- [Adatmodell](documentation/data-model.md)
+- [SQL-adatbázisséma](database/schema/schema.sql)
 
 ## Technológia
 
-A projekt adatbázis-kezelője SQLite.
+- SQLite – adatbázis-kezelés
+- Git és GitHub – verziókövetés
+- HTML, CSS és JavaScript – tervezett offline weboldal
 
-Az adatbázis szerkezeti leírása:
-- `database/schema/schema.sql`
-
-A tényleges SQLite-adatbázisfájl helyben, a `data/` könyvtárban található.
-Az adatbázisfájlokat a Git nem követi, azok nem kerülnek fel a GitHubra.
+Az adatbázisfájl helyben, a `data/` könyvtárban található. Az adatbázisfájlok és a nyers MSSZ-adatállományok nem kerülnek fel a GitHubra. A séma és a dokumentáció verziókövetésben marad.
