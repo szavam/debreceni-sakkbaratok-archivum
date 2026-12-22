@@ -2,3 +2,6 @@
 data/*.db
 data/*.sqlite
 data/*.sqlite3
+
+# MSSZ nyers adatállományok
+data/raw/mssz/*.txt
