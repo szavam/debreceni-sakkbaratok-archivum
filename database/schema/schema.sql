@@ -136,3 +136,19 @@ ON board_results(match_id);
 
 CREATE INDEX idx_penalties_team_round
 ON penalties(team_entry_id, round);
+
+-- A csapatok erősorrendjében szereplő játékosok
+CREATE TABLE team_entry_players (
+    team_entry_id INTEGER NOT NULL,
+    player_fide_id TEXT NOT NULL,
+    ranking_order INTEGER NOT NULL CHECK (ranking_order > 0),
+
+    PRIMARY KEY (team_entry_id, player_fide_id),
+    UNIQUE (team_entry_id, ranking_order),
+
+    FOREIGN KEY (team_entry_id)
+        REFERENCES team_entries(id),
+
+    FOREIGN KEY (player_fide_id)
+        REFERENCES players(fide_id)
+);

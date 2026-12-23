@@ -69,6 +69,25 @@ Ezért a competition_id és team_id mezők párosára nem alkalmazunk egyediség
 
 A klub hivatalos neve és a bajnokságban használt csapatnév külön kezelendő.
 
+
+### `team_entry_players` – A csapatok erősorrendjében szereplő játékosok
+
+A tábla egy adott bajnokságban induló csapathoz rendeli az erősorrendben szereplő játékosokat, és megőrzi az erősorrendi helyezésüket.
+
+| Mező | Típus | Leírás |
+|---|---|---|
+| `team_entry_id` | INTEGER | Hivatkozás a `team_entries` táblára |
+| `player_fide_id` | TEXT | Hivatkozás a játékos FIDE-azonosítójára |
+| `ranking_order` | INTEGER | Az erősorrendben elfoglalt hely |
+
+**Korlátozások:**
+- Egy játékos egy csapat erősorrendjében csak egyszer szerepelhet.
+- Egy erősorrendi helyet egy csapaton belül csak egy játékos foglalhat el.
+- A `ranking_order` értéke pozitív egész szám.
+- A játékosokat a `players` tábla FIDE-azonosítója kapcsolja össze.
+
+Az erősorrendben szereplő játékosokat akkor is rögzítjük, ha az adott idényben egyetlen mérkőzésen sem játszottak.
+
 ### 2.4. matches
 
 A bajnoki csoport összes mérkőzését tartalmazza.
